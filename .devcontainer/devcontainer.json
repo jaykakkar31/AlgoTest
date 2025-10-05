@@ -1,0 +1,9 @@
+{
+  "name": "Order API",
+  "dockerFile": "Dockerfile",
+  "context": "..",
+  "appPort": [8000, 8001, 8002],
+  "remoteUser": "root",
+  "onCreateCommand": "echo 'Container created.'",
+  "postCreateCommand": "chmod +x /workspaces/order-api/.devcontainer/start-services.sh && /workspaces/order-api/.devcontainer/start-services.sh"
+}

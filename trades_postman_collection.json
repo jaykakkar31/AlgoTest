@@ -1,0 +1,84 @@
+{
+	"info": {
+		"_postman_id": "e53966ba-07e5-4c7a-9126-b7ead139152d",
+		"name": "Trade Service API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "15426645"
+	},
+	"item": [
+		{
+			"name": "Record a Trade (POST)",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"price\": 101.55,\n    \"qty\": 8,\n    \"bid_order_id\": 1,\n    \"ask_order_id\": 2\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8001/trade",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8001",
+					"path": [
+						"trade"
+					],
+					"query": [
+						{
+							"key": "price",
+							"value": "101.55",
+							"disabled": true
+						},
+						{
+							"key": "qty",
+							"value": "8",
+							"disabled": true
+						},
+						{
+							"key": "bid_order_id",
+							"value": "1",
+							"disabled": true
+						},
+						{
+							"key": "ask_order_id",
+							"value": "2",
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get All Trades (GET)",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8001/trades",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8001",
+					"path": [
+						"trades"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
